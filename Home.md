@@ -17,7 +17,8 @@ console.log(anArray[1]);    //Outputs 2
 console.log(anArray[2]);    //Outputs 3
 console.log(anArray.length);//Outputs 3
 
-//Shifting to left means that the remaining elements are new indicated from left to right
+//Shifting to left means that the remaining elements 
+//are new indicated from left to right
 anArray.shift();
 
 //Value 2 has now the index 0!
