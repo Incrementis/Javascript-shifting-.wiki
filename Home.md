@@ -30,10 +30,17 @@ console.log(anArray.length);//Outputs 2
 ```
 
 ## Content
-The user interaction part, after pressing the button "_START & RESET_", could look like the content as seen below by starting "**index.html**" in a web browser.
+The user interaction part, after pressing the button "_START & RESET_", could look like the content as seen below by starting "**index.html**" in a web browser. The content is a marginal and unimproved [tic tac toe](https://en.wikipedia.org/wiki/Tic-tac-toe) game.
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-shifting-/blob/master/wiki_images/Figure1.png)
 
+* Beneath "Bar" and the button "_START & RESET_" there a row of circles and stars. They symbolize the players and the systems turn. The order is from left to right.
+* The circles are for the player.
+* The stars are for the system.
 
+* The player has to click an empty field beneath "_Board_" to occupy it. 
+* The systems AI should only be able to understand that a field is empty and places randomly a star on such.
+* 🅱️ utton "_START & RESET_" resets the current game and starts a new game.
+* 🅱️ utton "_SHIFT_" uses the _**shift**_ method to erase the players current turn and thus commences the systems turn.
 
-STILL IN WORK!
+The colored areas partly are for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files (folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
