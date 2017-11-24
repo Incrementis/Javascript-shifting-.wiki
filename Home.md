@@ -40,7 +40,7 @@ The user interaction part, after pressing the button "_START & RESET_", could lo
 
 * The player has to click an empty field beneath "_Board_" to occupy it. 
 * The systems AI should only be able to understand that a field is empty and places randomly a star on such.
-* 🅱️ utton "_START & RESET_" resets the current game and starts a new game.
+* 🅱️ utton "_START & RESET_" resets the current game and/or starts a new game.
 * 🅱️ utton "_SHIFT_" uses the _**shift**_ method to erase the players current turn and thus commences the systems turn.
 
 The colored areas partly are for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files (folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
