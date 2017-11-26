@@ -4,7 +4,7 @@
 
 ***
 
-Javascript`s array contain the [_**shift**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift) method.
+Javascript`s array contains the [_**shift**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift) method.
 
 The method _**shift**_ erases the first element in an array and shifts the remaining elements to left, as the following example should show:
 
