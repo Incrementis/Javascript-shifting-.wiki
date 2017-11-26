@@ -34,7 +34,7 @@ The user interaction part, after pressing the button "_START & RESET_", could lo
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-shifting-/blob/master/wiki_images/Figure1.png)
 
-* Between "Bar" and the button "_START & RESET_" there a row of circles and stars. They symbolize the players and the systems turn. The order is from left to right.
+* Between "Bar" and the button "_START & RESET_" there is a row of circles and stars. They symbolize the players and the systems turn. The order is from left to right.
 * The circles are for the player.
 * The stars are for the system.
 
