@@ -43,4 +43,4 @@ The user interaction part, after pressing the button "_START & RESET_", could lo
 * 🅱️ utton "_START & RESET_" resets the current game and/or starts a new game.
 * 🅱️ utton "_SHIFT_" uses the _**shift**_ method to erase the players current turn and thus commences the systems turn.
 
-The colored areas partly are for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files (folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
+The colored areas are partly for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files (folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
